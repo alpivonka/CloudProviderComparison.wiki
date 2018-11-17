@@ -1,5 +1,6 @@
 Welcome to the CloudProviderComparison wiki!
 
+## Services
 |Vendor|Compute Services|
 | ------------- |:-------------:|
 |**AWS**||
@@ -27,7 +28,7 @@ Welcome to the CloudProviderComparison wiki!
 ||Kubernetes|
 
 
-
+# Storage
 |Vendor|Storage Services|Database Services|Backup Services|
 | ------------- |:-------------:|:-------------:| -----:|
 |**AWS**||||
