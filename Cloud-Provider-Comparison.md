@@ -30,4 +30,21 @@ Welcome to the CloudProviderComparison wiki!
 
 |Vendor|Storage Services|Database Services|Backup Services|
 | ------------- |:-------------:|:-------------:| -----:|
-|**AWS**|a|b|c|
+|**AWS**||||
+||Simple Storage Service (S3)|Aurora|Glacier|
+||Elastic Block Storage (EBS)|RDS||
+||Elastic File System (EFS)|DynamoDB||
+||Storage Gateway|ElastiCache||
+||Snowball|Redshift||
+||Snowball Edge|Neptune||
+||Snowmobile|Database migration service||
+|**Azure**||||
+||Blob Storage|SQL Database|Archive Storage|
+||Queue Storage|Database for MySQL|Backup|
+||File Storage|Database for PostgreSQL|Site Recovery|
+||Disk Storage|Data Warehouse||
+||Data Lake Store|Server Stretch Database||
+|||Cosmos DB||
+|||Table Storage||
+|||Redis Cache||
+|||Data Factory||
