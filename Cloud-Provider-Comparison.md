@@ -54,3 +54,24 @@ Welcome to the CloudProviderComparison wiki!
 ||Persistent Disk|Cloud Bigtable||
 ||Transfer Appliance|Cloud Spanner||
 ||Transfer Service|Cloud Datastore||
+
+
+# Tools
+
+|Vendor|AI/ML|IoT|Serverless|
+| ------------- |:-------------:|:-------------:| -----:|
+|**AWS**||||
+||SageMaker|Iot Core|Lambda|
+||Comprehend|FreeRTOS|Serverless Application Repository|
+||Lex|Greengrass||
+||Polly|Iot 1-click||
+||Rekognition|Iot Analytics||
+||Machine Learning|IoT Button||
+||Translate|Iot Device Defender||
+||Transcribe|IoT Device Manager||
+||DeepLens|||
+||Deep Learning AMIs|||
+||Apache MXNet|||
+||TensorFlow|||
+|**Azure**||||
+|**Google Cloud**||||
