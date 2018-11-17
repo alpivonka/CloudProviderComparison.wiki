@@ -74,4 +74,15 @@ Welcome to the CloudProviderComparison wiki!
 ||Apache MXNet|||
 ||TensorFlow|||
 |**Azure**||||
+||Machine Learning|IoT Hub|Functions|
+||Azure Bot Service|IoT Edge||
+||Cognitive Services|Stream Analytics||
 |**Google Cloud**||||
+||Cloud Machine Learning|Cloud IoT Core|Cloud Functions|
+||Dialogflow Enterprise Edition|||
+||Cloud Natural Language|||
+||Cloud Speech API|||
+||Cloud Translation API|||
+||Cloud Video Intelligence|||
+||Cloud Job Discovery|||
+
