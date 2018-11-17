@@ -48,3 +48,8 @@ Welcome to the CloudProviderComparison wiki!
 |||Table Storage||
 |||Redis Cache||
 |||Data Factory||
+|**Google Cloud**||||
+||Cloud Storage|Cloud SQL||
+||Persistent Disk|Cloud Bigtable||
+||Transfer Appliance|Cloud Spanner||
+||Transfer Service|Cloud Datastore||
