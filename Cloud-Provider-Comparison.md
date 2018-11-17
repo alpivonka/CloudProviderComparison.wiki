@@ -18,3 +18,16 @@ Welcome to the CloudProviderComparison wiki!
 ||Virtual Machines|
 ||Virtual Machines Scale Sets|
 ||Azure Container Service (AKS)|
+||Container Instances|
+||Batch|
+||Service Fabric|
+||Cloud Services|
+|**Google Cloud**||
+||Compute Engine|
+||Kubernetes|
+
+
+
+|Vendor|Storage Services|Database Services|Backup Services|
+| ------------- |:-------------:|:-------------:| -----:|
+|**AWS**|a|b|c|
